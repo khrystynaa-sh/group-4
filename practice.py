@@ -172,6 +172,7 @@ def delete_task(task_id: int) -> bool:
         True
     """
     global _tasks
+    if
     # TODO: Student 6 - Implement this function
     # Hint: Find the task index, remove it from _tasks if found
     raise NotImplementedError("Student 6: Implement delete_task()")
